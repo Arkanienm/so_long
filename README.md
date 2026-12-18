@@ -63,7 +63,7 @@ make bonus
 
 ---
 
-## **🗺️ Format de la car(.ber)t :**
+## **🗺️ Format de la carte (.ber) :**
 
 ### **Le jeu accepte des cartes au format .ber. Elles doivent être rectangulaires et entourées de murs.**
 
